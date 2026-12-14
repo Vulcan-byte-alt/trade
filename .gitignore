@@ -70,3 +70,10 @@ settings.local.json
 
 # contest files
 CLAUDE_CONTEST_TRACKER.md
+# local agent notes
+CLAUDE*.md
+HANDOFF*.md
+NEXT_SESSION_PROMPT*.md
+.claude/
+docs/claude/
+.mcp.json
